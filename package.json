@@ -1,0 +1,23 @@
+{
+  "name": "jira-poller",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node --env-file-if-exists=.env dist/index.js",
+    "once": "node --env-file-if-exists=.env dist/index.js --once",
+    "dev": "npm run build && npm run start",
+    "test": "npm run build && node --test test/*.test.mjs",
+    "codex:login": "codex login",
+    "codex:login:device": "codex login --device-auth",
+    "codex:login:status": "codex login status"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.3",
+    "typescript": "^5.8.3"
+  }
+}
